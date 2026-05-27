@@ -1,0 +1,31 @@
+# Virtual Environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Dataset and Weights
+gtsrb-german-traffic-sign/
+weigths_tsr/
+*.keras
+*.pt
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+
+# Editor & OS
+.DS_Store
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Distribution
+*.egg-info/
+dist/
+build/

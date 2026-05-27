@@ -1,0 +1,8 @@
+numpy
+opencv-python
+tensorflow
+pillow
+ultralytics
+fastapi
+uvicorn
+# opendatasets, pandas, matplotlib, etc. are for notebook training but not needed for inference
